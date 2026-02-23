@@ -1,7 +1,7 @@
-/* General */
+/* General y Fondo */
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #fdfaf3; /* Fondo crema suave */
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fdfaf3;
     display: flex;
     justify-content: center;
     padding: 40px 20px;
@@ -14,93 +14,51 @@ body {
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(0,0,0,0.05);
     width: 100%;
-    max-width: 800px;
+    max-width: 700px;
     border: 1px solid #f0ece2;
 }
 
 /* Encabezado */
-.header {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-bottom: 30px;
-}
-
+.header { display: flex; align-items: center; gap: 15px; margin-bottom: 30px; }
 .logo { font-size: 2.5rem; }
-h1 { color: #2c3e50; margin: 0; font-size: 2rem; }
+h1 { color: #2c3e50; margin: 0; }
 
-/* Formulario */
-.search-box {
-    display: grid;
-    grid-template-columns: 1fr 1fr auto;
-    gap: 15px;
-    margin-bottom: 30px;
-}
-
-input {
-    padding: 12px 15px;
-    border: 1px solid #dcdcdc;
-    border-radius: 8px;
-    font-size: 1rem;
-    outline: none;
-    transition: border 0.3s;
-}
-
+/* Formulario Principal */
+.search-box { display: grid; grid-template-columns: 1fr 1fr auto; gap: 10px; margin-bottom: 20px; }
+input { padding: 12px; border: 1px solid #ddd; border-radius: 8px; outline: none; }
 input:focus { border-color: #42b983; }
 
-.btn-add {
-    background: linear-gradient(135deg, #42b983, #34a853);
-    color: white;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 8px;
-    font-weight: bold;
-    cursor: pointer;
-    box-shadow: 0 4px 10px rgba(52, 168, 83, 0.3);
-}
-
-.divider {
-    border: 0;
-    border-top: 1px solid #eee;
-    margin: 30px 0;
-}
+.divider { border: 0; border-top: 1px solid #eee; margin: 25px 0; }
 
 /* Tarjetas de Libros */
 .libro-card {
     background: white;
-    padding: 20px 25px;
+    padding: 20px;
     border-radius: 12px;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
-    border: 1px solid #f0f0f0;
-    transition: transform 0.2s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
 }
+.libro-card:hover { transform: translateY(-2px); }
 
-.libro-card:hover {
-    transform: translateY(-3px);
+/* Botones */
+button { cursor: pointer; font-weight: bold; transition: 0.2s; }
+
+.btn-add { background: linear-gradient(135deg, #42b983, #34a853); color: white; border: none; padding: 12px 20px; border-radius: 8px; }
+.btn-editar { background: #f39c12; color: white; border: none; padding: 8px 15px; border-radius: 6px; margin-right: 5px; }
+.btn-borrar { background: #e74c3c; color: white; border: none; padding: 8px 15px; border-radius: 6px; }
+.btn-cancel { background: #95a5a6; color: white; border: none; padding: 10px; border-radius: 8px; flex: 1; }
+
+/* Estilos del Modal */
+.modal {
+    display: none; 
+    position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.5); align-items: center; justify-content: center;
 }
-
-.libro-info b {
-    font-size: 1.1rem;
-    color: #333;
-}
-
-.libro-info span {
-    color: #666;
-    margin-left: 5px;
-}
-
-/* Botón Eliminar */
-.btn-borrar {
-    background: linear-gradient(135deg, #e74c3c, #c0392b);
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-weight: bold;
-    box-shadow: 0 4px 10px rgba(231, 76, 60, 0.3);
+.modal-content {
+    background: white; padding: 30px; border-radius: 15px; width: 350px;
+    display: flex; flex-direction: column; gap: 10px;
 }
