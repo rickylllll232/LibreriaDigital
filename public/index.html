@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Biblioteca</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container">
+        <div class="header">
+            <span class="logo">📚</span>
+            <h1>Mi Biblioteca</h1>
+        </div>
+        
+        <form id="libro-form" class="search-box">
+            <input type="text" id="titulo" placeholder="Título del libro" required>
+            <input type="text" id="autor" placeholder="Autor" required>
+            <button type="submit" class="btn-add">Agregar Libro</button>
+        </form>
+
+        <hr class="divider">
+
+        <div id="lista-libros">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
